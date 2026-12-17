@@ -1,5 +1,5 @@
 // =========================================================
-// Taxfyle — CPA Pro SLA Drift Monitor & Escalation Copilot
+// Taxfyle — CPA Pro SLA Drift Monitor & Escalation Engine
 // =========================================================
 
 const ENGAGEMENTS = [
@@ -464,7 +464,7 @@ document.getElementById('btn-reset-filters').addEventListener('click', () => {
 });
 
 // =========================================================
-// HANDOFF DOSSIER COPILOT (TAB 4)
+// HANDOFF DOSSIER ENGINE (TAB 4)
 // =========================================================
 function loadEngagementIntoCopilot(e) {
   document.getElementById('cp-eng-id').value = e.id;

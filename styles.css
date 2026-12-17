@@ -1107,7 +1107,7 @@ code {
 }
 
 /* =========================================================
-   COPILOT WORKSPACE (TAB 4)
+   HANDOFF ENGINE WORKSPACE (TAB 4)
    ========================================================= */
 .wa-workspace {
   display: grid;
@@ -1178,28 +1178,28 @@ code {
   margin-top: 6px;
 }
 
-.ai-output-box {
+.engine-output-box {
   background: var(--bg-light);
   border: 1.5px solid var(--txf-border);
   border-radius: 12px;
   padding: 18px;
 }
 
-.ai-decision-grid {
+.decision-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   margin-bottom: 16px;
 }
 
-.ai-kv {
+.engine-kv {
   background: var(--white);
   border: 1px solid var(--txf-border);
   border-radius: 8px;
   padding: 10px 12px;
 }
 
-.ai-kv span {
+.engine-kv span {
   display: block;
   font-size: 0.72rem;
   font-weight: 700;
@@ -1207,7 +1207,7 @@ code {
   color: var(--txf-slate-600);
 }
 
-.ai-kv strong {
+.engine-kv strong {
   font-size: 0.95rem;
   color: var(--txf-ink-950);
 }
@@ -1603,7 +1603,7 @@ code {
   }
 
   .form-grid-2,
-  .ai-decision-grid,
+  .decision-grid,
   .detail-grid {
     grid-template-columns: 1fr;
   }
@@ -1715,8 +1715,8 @@ code {
 .matrix-box,
 .road-card,
 .head-role-card,
-.ai-output-box,
-.ai-kv,
+.engine-output-box,
+.engine-kv,
 .detail-item,
 .kpi-box {
   min-width: 0;
@@ -1753,7 +1753,7 @@ code {
   }
 
   .form-grid-2,
-  .ai-decision-grid,
+  .decision-grid,
   .detail-grid {
     grid-template-columns: minmax(0, 1fr);
   }
